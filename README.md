@@ -198,7 +198,7 @@ AI_Customer_Intelligence/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/<your-username>/AI-Customer-Intelligence-Platform.git
+git clone (https://github.com/Isha2577/Customer_Intelligence_AI.git)
 cd AI-Customer-Intelligence-Platform
 ```
 
@@ -273,11 +273,14 @@ Contributions, issues, and feature requests are welcome.
 
 ## 📄 License
 
-Distributed under the **MIT License**. See `LICENSE` for details.
-
 ---
 
 ## 👤 Author
+Built as a major project exploring agentic AI applied to customer analytics.
+
+Feel free to connect, raise issues, or suggest features via GitHub Issues.
+
+⭐ If you find this project interesting, consider giving it a star!
 
 Built as a major project exploring agentic AI applied to customer analytics.
 
